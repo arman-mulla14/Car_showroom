@@ -349,6 +349,97 @@ table tr:hover {
     font-size: 1.5rem;
 }
 
+/* ----- Modern hero (user home) ----- */
+.hero {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    min-height: 320px;
+    margin-bottom: 1.75rem;
+    background: #0b1220;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+}
+
+.hero__video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.02);
+    filter: saturate(1.05) contrast(1.05);
+}
+
+.hero__overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(1200px 420px at 12% 20%, rgba(42,82,152,0.65) 0%, rgba(42,82,152,0.0) 60%),
+        linear-gradient(90deg, rgba(11,18,32,0.92) 0%, rgba(11,18,32,0.55) 45%, rgba(11,18,32,0.15) 100%);
+}
+
+.hero__content {
+    position: relative;
+    padding: 2.25rem 2.25rem;
+    max-width: 720px;
+    color: #fff;
+}
+
+.hero__eyebrow {
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.9;
+    margin-bottom: 0.65rem;
+}
+
+.hero__title {
+    font-size: 2rem;
+    line-height: 1.15;
+    margin-bottom: 0.75rem;
+}
+
+.hero__subtitle {
+    color: rgba(255,255,255,0.9);
+    font-size: 1.05rem;
+    margin-bottom: 1.25rem;
+}
+
+.hero__actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.hero__actions .btn {
+    min-width: 160px;
+}
+
+.hero__hint {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.8);
+}
+
+.section-title {
+    margin: 0.25rem 0 0.75rem;
+    color: #1e3c72;
+    font-size: 1.25rem;
+}
+
+@media (max-width: 640px) {
+    .hero {
+        min-height: 360px;
+    }
+    .hero__content {
+        padding: 1.5rem 1.25rem;
+    }
+    .hero__title {
+        font-size: 1.6rem;
+    }
+}
+
 /* ----- Action links ----- */
 .action-links a {
     margin-right: 0.5rem;
