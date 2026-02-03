@@ -82,10 +82,6 @@ CREATE TABLE invoices (
 );
 
 -- --------------------------------------------
--- Insert default admin (password: admin123)
+-- Default admin: Run setup.php once to create
+-- admin user (username: admin, password: admin123)
 -- --------------------------------------------
-INSERT INTO users (username, password, full_name, email, role) VALUES
-('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Admin User', 'admin@ishwarpur.com', 'admin');
-
--- Note: Default password for admin is 'password' (hashed above)
--- For demo: use password 'password' - the hash above is for 'password'
