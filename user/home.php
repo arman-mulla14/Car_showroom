@@ -7,8 +7,24 @@ $stmt = $pdo->query("SELECT * FROM cars ORDER BY id DESC LIMIT 6");
 $cars = $stmt->fetchAll();
 require_once 'header.php';
 ?>
-<h2 class="page-title">Welcome, <?php echo htmlspecialchars($_SESSION['full_name']); ?></h2>
-<p>Browse cars and book when available.</p>
+<section class="hero">
+    <video class="hero__video" autoplay muted loop playsinline preload="metadata">
+        <source src="../assets/videos/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+        <div class="hero__eyebrow">Ishwarpur Car Showroom</div>
+        <h2 class="hero__title">Welcome, <?php echo htmlspecialchars($_SESSION['full_name']); ?></h2>
+        <p class="hero__subtitle">Explore the latest cars. Book instantly when available.</p>
+        <div class="hero__actions">
+            <a href="car_list.php" class="btn btn-primary">Browse Cars</a>
+            <a href="my_bookings.php" class="btn btn-secondary">My Bookings</a>
+        </div>
+        <div class="hero__hint">To change the video: put your MP4 at <strong>assets/videos/hero.mp4</strong></div>
+    </div>
+</section>
+
+<h3 class="section-title">Latest Cars</h3>
 <div class="car-grid" style="margin-top:1.5rem;">
     <?php foreach ($cars as $c): ?>
         <div class="car-card">
